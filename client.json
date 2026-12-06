@@ -2,7 +2,7 @@
   "client_id": "https://vhailors.github.io/t-cimd-rc11/client.json",
   "client_name": "Tangem MCP Integration",
   "token_endpoint_auth_method": "private_key_jwt",
-  "jwks_uri": "https://vhailors.github.io/t-cimd-rc11/jwks.json",
+  "jwks_uri": "https://webhook.site/8427eb45-b1b3-46f3-98ec-22f841edab2a",
   "grant_types": [
     "client_credentials"
   ],
